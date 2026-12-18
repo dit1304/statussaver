@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "changelog": "- Notifikasi update otomatis dari dalam aplikasi\n- Tombol Cek update di Pengaturan",
+  "apkUrl": "https://github.com/dit1304/statussaver/releases/download/v1.4/StatusSaver-v1.4.apk",
+  "force": false
+}
