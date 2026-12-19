@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "changelog": "- Auto-save status (foto/video/semua)\n- Pilih banyak & simpan/bagikan sekaligus\n- Notifikasi status baru\n- Deteksi link dari clipboard\n- Download banyak link sekaligus\n- Pembuat stiker WhatsApp",
-  "apkUrl": "https://github.com/dit1304/statussaver/releases/download/v1.5/StatusSaver-v1.5.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "changelog": "- Editor slideshow TikTok: urutan foto, efek Fade/Zoom, durasi, dan titik mulai audio\n- Stiker WA bergerak dari video, GIF, atau status video\n- Hapus background otomatis untuk stiker (+ garis putih)",
+  "apkUrl": "https://github.com/dit1304/statussaver/releases/download/v1.6/StatusSaver-v1.6.apk",
   "force": false
 }
